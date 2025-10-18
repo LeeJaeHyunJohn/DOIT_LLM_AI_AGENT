@@ -1,0 +1,23 @@
+.env
+.venv
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 환경 변수 파일
+#.env
+
+# 가상환경 폴더 (이름이 무엇이든 전부 무시)
+# .venv
+# venv/
+# ENV/
+# env.bak/
+# venv.bak/
+
+# 파이썬 캐시
+# __pycache__/
+# *.pyc
+
+# # 맥 전용 숨김파일
+# .DS_Store

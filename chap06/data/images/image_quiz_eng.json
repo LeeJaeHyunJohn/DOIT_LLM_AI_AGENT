@@ -1,0 +1,22 @@
+[
+    {
+        "no": 1,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) Various types of bread are displayed.\n- (2) Two employees are wearing hats.\n- (3) There are price tags on the bread.\n- (4) People are lining up to buy bread.",
+        "img": "mangwon_bakery.jpg"
+    },
+    {
+        "no": 2,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) Many people are attending a large indoor event.\n- (2) People are holding books and writing tools.\n- (3) There is a banner on the wall that says \"DIVE 2024 IN BUSAN.\"\n- (4) Everyone is seated at tables.",
+        "img": "busan_dive.jpg"
+    },
+    {
+        "no": 3,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) It shows the interior of a café.\n- (2) The seating arrangements are along the wall.\n- (3) The wall behind the kitchen area is painted yellow.\n- (4) You can see outside through the windows.",
+        "img": "local_stitch_terrarosa.jpg"
+    },
+    {
+        "no": 4,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) Many people are seated in the lounge.\n- (2) The floor is made of wood.\n- (3) There are multiple lights installed on the ceiling.\n- (4) It's raining outside the windows.",
+        "img": "seolleung_terrarosa.jpg"
+    }
+]
